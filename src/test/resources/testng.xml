@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="EYOUTH Automation Suite" verbose="1" parallel="false">
+    <test name="EYOUTH Regression Tests">
+        <classes>
+            <class name="tests.SearchAndNavigationTests"/>
+            <class name="tests.AuthTests"/>
+            <class name="tests.CourseTests"/>
+            <class name="tests.FooterSocialTests"/>
+        </classes>
+    </test>
+</suite>
