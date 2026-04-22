@@ -8,7 +8,7 @@ Automated testing framework for [eyouthlearning.com](https://eyouthlearning.com)
 * [cite_start]**Test Framework:** TestNG 7.11.0 [cite: 9]
 * [cite_start]**Build Tool:** Maven [cite: 10]
 * [cite_start]**Design Pattern:** Page Object Model (POM) [cite: 11]
-* [cite_start]**Reporting:** Allure Report [cite: 12]
+* [cite_start]**Reporting:** Allure Report 2.30.0 [cite: 12]
 
 ##  Project Structure
 * [cite_start]`src/main/java/base`: Setup and teardown configurations. [cite: 15]
@@ -20,7 +20,7 @@ Automated testing framework for [eyouthlearning.com](https://eyouthlearning.com)
 
 | TC# | Description | Status | Note |
 |-----|-------------|--------|------|
-| TC3 | Open Registration Page | ✅ Pass | [cite_start]URL contains `/auth/register` [cite: 22] |
+| TC3 | Open Registration Page | ✅ Pass | [cite_start]URL contains `/signup` [cite: 22] |
 | TC8 | Facebook Link | ✅ Pass | [cite_start]Opens in a new tab [cite: 22] |
 | TC10| YouTube Link | ❌ Fail (Bug) | [cite_start]**Bug Found:** YouTube icon is missing in the actual footer. [cite: 57] |
 | TC1 | Search Validation | ❌ Fail (Bug) | [cite_start]**Bug Found:** Page title/URL doesn't update dynamically. [cite: 43] |
@@ -29,7 +29,7 @@ Automated testing framework for [eyouthlearning.com](https://eyouthlearning.com)
 > [cite_start]**Note:** Failed tests (Red) in the report represent real discrepancies between the provided requirements and the live website behavior. [cite: 86]
 
 ##  How to Run
-1. Clone the repository.
+1. git clone https://github.com/malakwaelkamall-cloud/automation-testing-project.git
 2. [cite_start]Update `src/test/resources/config.properties` with your credentials. [cite: 55]
 3. Run tests:
    ```bash
