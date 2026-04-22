@@ -18,13 +18,24 @@ Automated testing framework for [eyouthlearning.com](https://eyouthlearning.com)
 ##  Test Case Coverage & Findings
 [cite_start]The framework covers 11 test cases including registration, login, course search, and footer validation. [cite: 5]
 
-| TC# | Description | Status | Note |
-|-----|-------------|--------|------|
-| TC3 | Open Registration Page | ✅ Pass | [cite_start]URL contains `/signup` [cite: 22] |
-| TC8 | Facebook Link | ✅ Pass | [cite_start]Opens in a new tab [cite: 22] |
-| TC10| YouTube Link | ❌ Fail (Bug) | [cite_start]**Bug Found:** YouTube icon is missing in the actual footer. [cite: 57] |
-| TC1 | Search Validation | ❌ Fail (Bug) | [cite_start]**Bug Found:** Page title/URL doesn't update dynamically. [cite: 43] |
-| TC4 | Empty Username Registration | ❌ Fail | [cite_start]Validation handled via React state (Toast) instead of DOM error. [cite: 57] |
+## 📊 Test Case Coverage
+
+| TC# | Test Case Description | Status | Note / Bug Found |
+|:---:|-----------------------|:------:|------------------|
+| TC1 | Search Validation | ❌ Fail | **Bug:** Page title/URL doesn't update dynamically. |
+| TC2 | Login with Valid Credentials | ✅ Pass | |
+| TC3 | Navigation to Signup Page | ✅ Pass | Verified URL contains `/signup` |
+| TC4 | Empty Username Registration | ❌ Fail | Validation handled via Toast instead of DOM error. |
+| TC5 | Registration with Valid Data | ✅ Pass | |
+| TC6 | Login with Invalid Credentials | ✅ Pass | |
+| TC7 | Forget Password Link | ✅ Pass | |
+| TC8 | Facebook Social Link | ✅ Pass | Verified opens in a new tab. |
+| TC9 | Instagram Social Link | ✅ Pass | |
+| TC10| YouTube Social Link | ❌ Fail | **Bug Found:** YouTube icon is missing in the actual footer. |
+| TC11| Terms and Conditions Link | ✅ Pass | |
+
+> **Note:** Failed tests (Red) in the report represent real discrepancies between the provided requirements and the live website behavior.uTube icon is missing in footer.
+TC11,Terms and Conditions Link,✅ Pass,
 
 > [cite_start]**Note:** Failed tests (Red) in the report represent real discrepancies between the provided requirements and the live website behavior. [cite: 86]
 
